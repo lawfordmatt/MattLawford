@@ -228,7 +228,7 @@
 .coursework-page .course-feature>details[open]{margin-top:0}
 @media(max-width:1050px){.coursework-page .course-group .edu-course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.coursework-page .course-preview-photo{aspect-ratio:16/9;max-height:215px}.coursework-page .educational-studies .course-banner h3{font-size:26px}}
 @media(max-width:700px){.coursework-page .course-group-stack{gap:30px}.coursework-page .course-category-heading{margin-bottom:13px}.coursework-page .course-category-heading h3{font-size:25px}.coursework-page .course-group .edu-course-grid{gap:10px}.coursework-page .educational-studies .course-feature{padding:0 11px 12px}.coursework-page .course-banner{margin:0 -11px 10px}.coursework-page .course-preview-photo{aspect-ratio:4/3;max-height:185px}.coursework-page .course-banner-text{padding:12px 11px 2px;gap:6px}.coursework-page .educational-studies .course-banner h3{font-size:21px}.coursework-page .course-banner p{font-size:12px}.coursework-page .course-preview-photo .course-term{top:7px;left:7px;font-size:10px;padding:5px 6px}.coursework-page .course-feature:has(>details[open]) .course-banner{grid-template-columns:minmax(0,120px) minmax(0,1fr)}.coursework-page .course-feature:has(>details[open]) .course-banner-text{padding:12px}.coursework-page .course-feature:has(>details[open]) .course-banner h3{font-size:24px}}
-@media(max-width:400px){.coursework-page .course-group .edu-course-grid,.coursework-page .course-preview-photo{aspect-ratio:16/9;max-height:185px}.coursework-page .educational-studies .course-banner h3{font-size:25px}}
+@media(max-width:400px){.coursework-page .course-group .edu-course-grid{grid-template-columns:minmax(0,1fr)}.coursework-page .course-preview-photo{aspect-ratio:16/9;max-height:185px}.coursework-page .educational-studies .course-banner h3{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.coursework-page .course-feature,.coursework-page .course-preview-photo .course-art{transition:none}.coursework-page .educational-studies .course-feature:hover,.coursework-page .course-feature:hover .course-preview-photo .course-art{transform:none}}
 </style><style id="unified-course-format">
 
@@ -241,18 +241,16 @@
 .coursework-page .course-learning-grid .remote-lab p{font-size:14px;line-height:1.6;margin:0}
 .coursework-page .course-learning-grid .remote-lab-skills span{color:var(--course-ink);background:color-mix(in srgb,var(--course-accent) 15%,white)}
 .coursework-page .course-feature>details>.course-instructor{margin-top:15px}
-@media(max-width:1050px){}
+
 @media(max-width:700px){.coursework-page .course-feature>details>.course-learning-grid{grid-template-columns:1fr}.coursework-page .course-feature>details>.course-overview-heading,.coursework-page .course-feature>details>.course-component-heading,.coursework-page .course-feature>details>.course-project-heading{font-size:21px}}
-@media(max-width:400px){}
-</style><style id="coursework-uniform-subject-grid">
-/* Keep preview cards the same width and visual structure in every subject area. */
-.coursework-page .course-group .edu-course-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
-.coursework-page .course-preview-photo{aspect-ratio:4/3;max-height:none}
-.coursework-page .course-feature:has(>details[open]){grid-column:1/-1}
-.coursework-page .course-feature:has(>details[open]) .course-preview-photo{aspect-ratio:4/3;max-height:none}
-@media(max-width:1050px){.coursework-page .course-group .edu-course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.coursework-page .course-preview-photo{aspect-ratio:16/9}}
-@media(max-width:700px){.coursework-page .course-group .edu-course-grid{gap:10px}.coursework-page .course-preview-photo{aspect-ratio:4/3}}
-@media(max-width:400px){.coursework-page .course-group .edu-course-grid{grid-template-columns:minmax(0,1fr)}.coursework-page .course-preview-photo{aspect-ratio:16/9}}
+
+</style><style id="coursework-restored-layout">
+/* Restore the previous group layouts; use identical preview styling for every course. */
+.coursework-page .course-group#soil-crop .edu-course-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.coursework-page .course-group .edu-course-grid:has(>article:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+.coursework-page .course-group .edu-course-grid:has(>article:only-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1050px){.coursework-page .course-group#soil-crop .edu-course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:400px){.coursework-page .course-group#soil-crop .edu-course-grid,.coursework-page .course-group .edu-course-grid:has(>article:nth-child(2):last-child),.coursework-page .course-group .edu-course-grid:has(>article:only-child){grid-template-columns:minmax(0,1fr)}}
 </style></head>
 <body id="top" class="inner-page portfolio-page coursework-page"><a href="#main-content" class="skip-link">Skip to content</a>
 <header><nav class="wrap nav" aria-label="Main navigation"><a class="logo" href="index.html"><img class="mark header-portrait" src="header-swimming-portrait.svg?v=2" alt="" width="42" height="42" style="display:block;object-fit:cover;width:42px;height:42px;flex:0 0 42px;border-radius:50%;background:#173a2d;border:1px solid #173a2d55"> Matt Lawford</a><button class="toggle" aria-expanded="false" aria-controls="navigation">Menu</button><div class="links" id="navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research interests</a><a href="education.html" aria-current="page">Relevant Coursework</a><a href="experience.html">Work experience</a><a href="publications.html">Publications</a><a href="contact.html">Contact</a></div></nav></header>
