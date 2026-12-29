@@ -22,3 +22,26 @@ details summary::-webkit-details-marker{display:none}details summary::after{cont
 /* Shared header portrait, cropped from the supplied UofG swimming headshot. */
 body .logo .mark{background:#173a2d url("data:image/webp;base64,UklGRswFAABXRUJQVlA4IMAFAAAwHACdASpgAGAAPqlKnUsmJCKhqdLtaMAVCWMAx9xQByGQG9AT8rnZF2OL+y8gZcRmxK6u9p961br5l2VQyDlk7KRhADaQmLXOafspbcogspfRz6zdkTuHUg71scCKXVBqDxbUUhnNReBEzKDpABmP0HSj6sbIYdXmWel+ZQGpRuXHfXKQrKaRDnAxbjvPF6tIwgLPdZrHIKEgmJYvZ2oTbwXKKLlO1Neiii6wdL251MwBApayX6cWva2CD4jT+dZ+typGZ8cumTeGc2BaovLub0RakWGZdtbHBy6jFIq7T5xHkqMqvwTgFCAA/vmr7qtS6+vPC/zeSMc6+411FZI2/8s6hfRPwH1Z9dUYhofoYiCxmHmn9PQVS5WWfidRfKXDasSqW4v740c7e+JiUCXSTvBu+wGV7t4nKRlgdPOhO/p87xSMZiWKH88RfZTG775pcR1qPNTdtbKq8JjVXu0863jLkBQdGZAgKH9GX5/CYqAb/Jp3PZJ3DfmywJeGJkalHyTbSN3034FWf/2Jqp74/WrEKLKIUWyJ9mCYDvxKoQb7cNGlgXqFzAYq6IsP8OzuSdx82tJnfvh+6Nb3fPhs4Rt1yom7IBhHxvr+kNS/SW4T3AK6OxJcjvuRCKwd2wqcm1t82JfgZYL1YW6DYmUMt+3oFMywIXGHV2UjojxmRbZx1tis+BigYcVdSytrw+I4qMCw9VGRAJZF61Mec9WnVRX66vAipKD+DYHbo2tqosOL+3D/pXtbRIMjp8ywdXJtPe7ePWP0URUkLa5n6Wia1Q82wuwhQ7OnqkaqWm1Oc5GMlft8yyVPMTU3SMqTNUxkSN3hnoX4A8eX9AHyWl8wNfX3q6RNqQyLLsTQKPAyRK74WgMCwirmMpM759UG0Ll5C4jP/++6E33FgLa/nPcl+wT/90R43z1tOaU/PD6+4K2+ZfTXN4eg1wcGu/P8OQc+cBE1VQbHlfNhB5R2MD4sczeZQgXpCn8UiG48O3fZ7GmYOQaSZlQFX7sHgxQgbx5/Xq8vTIdpLeWS4B5LpVbG922D0Y9aS7oUWk82ZM1MDMhevM83SOg3N0kNlS4AgHPNoM9kw3qP24r05d4fVUqtzryxyHOOn4e8d1Q0Siv5zhn8h+onnE7AqlVnbe3VyAWRQxXusfmKhzRCWfE6TxaJZaNMs49xDQ3DYFx1qlHzghSlKg36XWFZXpwXwdQMahvAXTkzWJsotMX9kEEtiTf9H6Knv7NIBVJFPklLj8ynkqIWe6tPXdmniCn7rjZ0OV/hIgosxnNY2JNQ5p8Mkfy1DAXnqQIDaYujrrBadenH5cwLHdh5OxURVYRMLIdZRwR3/tzzO620/15OKxyAF/irrZbi4Gn6Q/40B4ZhL15N2ToqUYddgXHqZyiEkSmLYQSOWhwlckm4pVePKTz5M6qZAZuiNDjpqAP8BRBpU8FwRkOXjfjimmjfJ2lrCXMTlns6yjHIGvKK6Raq1vMTs9Bzc7C9nZo8vsZ1kgVm8XztB3GsMmpqU3IgBum4PPPd/Ywa0VHtqLs6wFMx5lsQGXIL3YW7W7/3YvwMUhHWD/JMmEdqC7ruAYjuRjocq88YpvnTeA1JQqmMAcVH1eHZLW9v1DksV59HQEJo3wGbW/E7fmbPu6JYpRX5ZrsMwQR4nA7qRjUcRHQ6lKBO5hILjAY9ljVf4pOklHojrsm18wED8mvuInBESITtMKxwyUMDopNZm6cHsqaRyvhnGq+ltb+b3e/RqksbTBI0VaIPt8n+Z3TT+mJw/j8dTmL72Iet1kF/IXL9xLSSZ4L3xUTJwTI0syyF3yBfA1YvWyGo75nIqKEZkAPhOF278U6FKSq8UA0vEd+t7gJiMnU6xK4VJmfjoR1YS2c2mIxABenWEvNimTH0UHsHADYHdyTSxPeHeRlfpDaTfG3TAw4N3X4giwC+uccASUQlJAhWIMAe74AAAA==") center/cover no-repeat;width:42px;height:42px;flex:0 0 42px;border:1px solid #173a2d55;border-radius:50%;font-size:0;color:transparent;overflow:hidden;box-shadow:0 0 0 2px #fffdf7}
 @media(max-width:600px){body .logo .mark{width:39px;height:39px;flex-basis:39px}}
+
+
+/* Shared bottom navigation and footer on every portfolio page. */
+body .portfolio-bottom{padding:32px 0 40px}
+body .portfolio-bottom-wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+body .portfolio-bottom-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+body .portfolio-bottom-nav a{display:flex;flex-direction:column;gap:5px;justify-content:center;min-width:0;min-height:86px;padding:18px 20px;border:1px solid #d2dbcb;border-radius:9px;background:#fffdf8;color:#173a2d;text-decoration:none;transition:background .2s,transform .2s;box-sizing:border-box}
+body .portfolio-bottom-nav a span{font:600 12px/1.4 system-ui,sans-serif;color:#53675c}
+body .portfolio-bottom-nav a strong{font:650 18px/1.4 system-ui,sans-serif;overflow-wrap:break-word}
+body .portfolio-bottom-nav a:last-child{text-align:right;background:#173a2d;border-color:#173a2d;color:#fffdf8}
+body .portfolio-bottom-nav a:last-child span{color:#d6e6c9}
+body .portfolio-bottom-nav a:hover{background:#e5ebdc;transform:translateY(-2px)}
+body .portfolio-bottom-nav a:last-child:hover{background:#2b5340}
+body .portfolio-standard-footer{background:#142f25;color:#c3d0c0;padding:28px 0}
+body .portfolio-standard-footer .portfolio-bottom-wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px}
+body .portfolio-standard-footer .portfolio-footer-name{color:#f4f4e8;font:750 16px/1.45 system-ui,sans-serif;margin:0}
+body .portfolio-standard-footer .portfolio-footer-sub{color:#b8cbb8;font:400 12px/1.5 system-ui,sans-serif;margin:4px 0 0}
+body .portfolio-standard-footer nav{display:flex;flex-wrap:wrap;gap:15px;justify-content:flex-end}
+body .portfolio-standard-footer nav a{color:#d6e1d3;font:500 12px/1.5 system-ui,sans-serif;text-decoration:none;text-underline-offset:4px}
+body .portfolio-standard-footer nav a:hover{text-decoration:underline}
+body .portfolio-standard-footer a:focus-visible{outline:2px solid #d6e6c9;outline-offset:4px}
+@media(max-width:700px){body .portfolio-bottom{padding:26px 0 32px}body .portfolio-bottom-wrap{width:calc(100% - 32px)}body .portfolio-bottom-nav{gap:10px}body .portfolio-bottom-nav a{padding:13px;min-height:78px}body .portfolio-bottom-nav a strong{font-size:15px}body .portfolio-standard-footer .portfolio-bottom-wrap{grid-template-columns:1fr;gap:12px}body .portfolio-standard-footer nav{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){body .portfolio-bottom-nav a{transition:none}body .portfolio-bottom-nav a:hover{transform:none}}
